@@ -30,6 +30,7 @@ ___
 Find elements by ID
 
 **android.byId("id")**
+
 **ios.byId("id")**
 
 | Parameter  | Type | Description | Return |
@@ -41,6 +42,7 @@ ___
 Find elements by class name
 
 **android.byClassName("className")**
+
 **ios.byClassName("className")**
 
 | Parameter  | Type | Description | Return |
@@ -52,6 +54,7 @@ ___
 Find elements by Xpath
 
 **android.byXapth("xpath")**
+
 **ios.byXapth("xpath") **
 
 | Parameter  | Type | Description | Return |
@@ -63,6 +66,7 @@ ___
 Move back
 
 **android.back()**
+
 **ios.back()**
 
 ___
@@ -70,6 +74,7 @@ ___
 Prints the current orientation of a mobile devices desktop.
 
 **android.getOrientation()**
+
 **ios.getOrientation()**
 
 ___
@@ -77,6 +82,7 @@ ___
 Prints the capabilities of the current driver.
 
 **android.getCapabilities()**
+
 **ios.getCapabilities()**
 
 ___
@@ -84,6 +90,7 @@ ___
 Retrieves a XML view of the current screen.
 
 **android.getSource()** 
+
 **ios.getSource()**
 
 ___
@@ -91,6 +98,7 @@ ___
 Terminates the driver instance.
 
 **android.quit()** 
+
 **ios.quit()**
 
 ___
@@ -98,6 +106,7 @@ ___
 Prints the ID of this session.
 
 **android.getSessionId()**
+
 **ios.getSessionId()**
 
 ___
@@ -105,6 +114,7 @@ ___
 Prints all defined Strings from an app for the default language.
 
 **android.getAppStringMap()**
+
 **ios.getAppStringMap()**
 
 ___
@@ -112,6 +122,7 @@ ___
 Prints the device date and time for both iOS and Android devices.
 
 **android.getDeviceTime()**
+
 **ios.getDeviceTime()**
 
 ___
@@ -119,6 +130,7 @@ ___
 Hides the keyboard if it is showing.
 
 **android.hideKeyboard()**
+
 **ios.hideKeyboard()**
 
 ___
@@ -126,6 +138,7 @@ ___
 Prints the current context.
 
 **android.getContext()**
+
 **ios.getContext()**
 
 ___
@@ -133,6 +146,7 @@ ___
 Prints the available contexts.
 
 **android.getContextHandles()** 
+
 **ios.getContextHandles()**
 
 ___
