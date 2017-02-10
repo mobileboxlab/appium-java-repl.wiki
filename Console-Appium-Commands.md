@@ -13,5 +13,5 @@ Now we can start an Appium session from the console or Appium GUI, after it star
 
 Appium Java REPL come with commands for Android and iOS platforms. You can print all commands available for both platforms through the **help()** command:
 
-![](file:///home/pierre/workspace/appium-java-repl/appium-java-repl/img/c5.png)
+![](https://mobileboxlab.github.io/appium-java-repl/img/c5.png)
 
