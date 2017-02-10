@@ -22,4 +22,5 @@ Appium Java REPL is built on top of [Java-REPL](https://github.com/albertlatacz/
 * [Getting Started](https://github.com/mobileboxlab/appium-java-repl/wiki/Getting-Started)
 * [Appium Commands](https://github.com/mobileboxlab/appium-java-repl/wiki/Appium-Commands)
 * [Android Commands](https://github.com/mobileboxlab/appium-java-repl/wiki/Android-Commands)
-* [iOS Commands]()
+* [iOS Commands](https://github.com/mobileboxlab/appium-java-repl/wiki/iOS-Commands)
+* [Appium and iOS Commands](https://github.com/mobileboxlab/appium-java-repl/wiki/Android-and-iOS-Commands)
