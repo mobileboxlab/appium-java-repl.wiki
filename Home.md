@@ -16,3 +16,10 @@ Actually exists some Appium REPL implementations such as:
 + [Appium Ruby Console](https://github.com/appium/ruby_console)
 
 Appium Java REPL is built on top of [Java-REPL](https://github.com/albertlatacz/java-repl) by [Albert Latacz](https://github.com/albertlatacz) implementation (you can play with it [online](http://www.javarepl.com/console.html)).
+
+## Documentation
+
+* [Getting Started](https://github.com/mobileboxlab/appium-java-repl/wiki/Getting-Started)
+* [Appium Commands](https://github.com/mobileboxlab/appium-java-repl/wiki/Appium-Commands)
+* [Android Commands](https://github.com/mobileboxlab/appium-java-repl/wiki/Android-Commands)
+* [iOS Commands]()
