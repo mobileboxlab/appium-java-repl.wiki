@@ -1,4 +1,4 @@
-# Console Appium Commands
+# Appium Commands
 ___
 
 Appium Java REPL comes with some useful commands at the REPL-prompt: such as: find an element, get source, get current activity, etc.
