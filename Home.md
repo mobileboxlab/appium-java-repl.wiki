@@ -1,5 +1,7 @@
 # Welcome to the Appium Java REPL
 *Simple Java REPL for controlling mobile apps through Appium*
+
+![](https://mobileboxlab.github.io/appium-java-repl/img/start.gif)
 ___
 
 ## INTRODUCTION
