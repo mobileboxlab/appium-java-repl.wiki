@@ -7,7 +7,7 @@ In order to use Appium on the console, we need imports all the static member of 
 
 Type ```import static com.mobilebox.repl.Appium.*;```
 
-![](file:///home/pierre/workspace/appium-java-repl/appium-java-repl/img/c3.png)
+![](https://mobileboxlab.github.io/appium-java-repl/img/c3.png)
 
 Now we can start an Appium session from the console or Appium GUI, after it start you can interact with the AUT.
 
