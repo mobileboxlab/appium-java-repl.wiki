@@ -2,9 +2,9 @@
 ___
 
 Start an Appium session for an Andorid app
-* ```android.start("device name", "udid", "app path", "appium server url","command timeout")```
 
-		
+**android.start("device name", "udid", "app path", "appium server url","command timeout")**	
+
 | Parameter  | Type | Description | 
 | ------------- | ------------- | ------------- |
 | deviceName |	String | The kind of mobile device or emulator to use|
