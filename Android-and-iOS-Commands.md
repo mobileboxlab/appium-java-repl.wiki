@@ -55,7 +55,7 @@ Find elements by Xpath
 
 **android.byXapth("xpath")**
 
-**ios.byXapth("xpath") **
+**ios.byXapth("xpath")**
 
 | Parameter  | Type | Description | Return |
 | ------------- | ------------- | ------------- | ------------- |
